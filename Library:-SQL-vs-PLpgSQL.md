@@ -1,7 +1,7 @@
 ...
 
 ##Examples
-First version of `term_lib.score_pairs(text,text[],jsonb)` was SQL,
+Compare the [`term_lib.score_pairs_tab()` function](https://github.com/ppKrauss/sql-term/blob/master/src/ini1.sql) with this first version of `term_lib.score_pairs(text,text[],jsonb)`, that was "pure SQL",
 ```sql
 CREATE FUNCTION term_lib.score_pairs(
 	--
@@ -27,3 +27,4 @@ CREATE FUNCTION term_lib.score_pairs(
 	) t,  j;
 $f$ LANGUAGE SQL IMMUTABLE;
 ```
+There are some "human readable" drawbacks, solved in a PL/pgSQL implementation, and performance issues, also solved with PL/pgSQL.
