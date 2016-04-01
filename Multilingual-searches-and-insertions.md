@@ -9,6 +9,9 @@ This search must be used also before each INSERT instruction, to avoid "duplicat
  2. when namespace have `group_unique` property in false, the search before insert is performed with a one-bit-mask (so specific language, and free to repeat same term in other language).
  3. when `group_unique` is false and `group_exceptsimple` is true, the search before insert is performed with a one-bit-mask but a complementar searching (UNION) is performed for avoid duplication with "code namespaces" (`simple` language). 
 
+## The COUNTRY-wayta example
+... see [sql_mode1/nsCountry_build.sql](https://github.com/ppKrauss/sql-term/blob/master/src/sql_mode1/nsCountry_build.sql)  ... see big changes in results,  when config changes.
+
 ## NOTE
 
 See 
