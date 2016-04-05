@@ -1,0 +1,1 @@
+`cat datapackage.json | python -m json.tool | more`
